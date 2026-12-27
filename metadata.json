@@ -1,0 +1,6 @@
+{
+  "name": "ResQNet AI",
+  "description": "Flood risk prediction, geospatial intelligence, and disaster response coordination platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
