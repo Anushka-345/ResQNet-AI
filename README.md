@@ -1,4 +1,4 @@
-# 🌊 ResQNet AI
+
 ### Intelligent Flood Risk Prediction & Disaster Response Platform
 
 **Transforming Disaster Management Through Artificial Intelligence, Machine Learning, Deep Learning, and Geospatial Intelligence.**
@@ -8,6 +8,15 @@ ResQNet AI is an intelligent flood-risk assessment and disaster-response platfor
 By combining machine learning models, geospatial analytics, deep learning-based image segmentation, and real-time environmental data integration, ResQNet AI aims to provide actionable insights for disaster preparedness and response.
 
 ---
+
+## 📸 Screenshots
+
+
+<img width="1440" height="900" alt="r1-prediction" src="https://github.com/user-attachments/assets/b667a6be-edc8-49d7-8041-8129be837ac9" />
+<img width="1440" height="900" alt="r2-map" src="https://github.com/user-attachments/assets/055a6836-09b2-4e10-a042-149cd1c2d4cc" />
+
+
+
 
 ## 🚀 Vision
 
